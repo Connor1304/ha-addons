@@ -1,0 +1,19 @@
+name: Cloudflare Tunnel (my own)
+version: "1.0.0"
+slug: cloudflared_tunnel
+description: Runs Cloudflare's official cloudflared to give Home Assistant a public HTTPS address.
+arch:
+  - aarch64
+  - amd64
+startup: services
+boot: auto
+init: false
+options:
+  tunnel_token: ""
+  quick_tunnel_url: "http://homeassistant:80"
+schema:
+  # Paste the token from Cloudflare Zero Trust > Networks > Tunnels.
+  # Leave empty to run a temporary quick tunnel (random trycloudflare.com address).
+  tunnel_token: password?
+  # Only used by the quick tunnel. Your HA listens on port 80.
+  quick_tunnel_url: url
