@@ -5,5 +5,5 @@ then paste `https://github.com/Connor1304/ha-addons`.
 
 ## Cloudflare Tunnel (my own)
 Runs Cloudflare's official `cloudflared` (copied from the pinned `cloudflare/cloudflared` image).
-- `tunnel_token` set: runs your named tunnel from Cloudflare Zero Trust.
-- `tunnel_token` empty: runs a temporary quick tunnel; the `trycloudflare.com` address is in the log.
+Paste your tunnel token (Cloudflare Zero Trust > Networks > Tunnels) in the Configuration tab.
+The public hostname and target (`http://homeassistant:80`) are set in the Cloudflare dashboard.
